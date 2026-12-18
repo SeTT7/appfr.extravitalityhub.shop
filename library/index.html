@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Bibliothèque — L'Appel de Mon Ange</title>
+<meta property="og:title" content="Bibliothèque — L'Appel de Mon Ange">
+<meta property="og:description" content="Les quatre livres sacrés — lisez chaque chapitre à votre rythme.">
+<meta name="theme-color" content="#FBF7EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mon Ange">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .book-card { position: relative; display: flex; gap: 18px; align-items: flex-start; padding: 24px 22px; background: linear-gradient(135deg, #0F0A04 0%, #1A1208 100%); border: 1px solid rgba(201,168,76,0.28); border-radius: 10px; text-decoration: none; color: inherit; box-shadow: 0 8px 24px rgba(0,0,0,0.5); transition: border-color 0.25s, transform 0.2s, box-shadow 0.25s; }
+  .book-card:hover { border-color: rgba(201,168,76,0.6); transform: translateY(-3px); box-shadow: 0 14px 36px rgba(0,0,0,0.65), 0 0 32px rgba(201,168,76,0.15); }
+  .book-icon { flex: 0 0 52px; height: 52px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.4); color: var(--gold-light); }
+  .book-icon svg { width: 24px; height: 24px; }
+  .book-body { flex: 1; min-width: 0; }
+  .book-title { font-family: 'Cinzel', serif; font-size: clamp(17px, 2.4vw, 20px); font-weight: 700; color: var(--white); letter-spacing: 1px; margin-bottom: 6px; line-height: 1.3; }
+  .book-desc { font-size: 14px; line-height: 1.55; color: var(--muted); margin-bottom: 0; }
+  .book-arrow { font-family: 'Cinzel', serif; font-size: 24px; color: var(--gold); opacity: 0.55; align-self: center; transition: transform 0.2s, opacity 0.2s; }
+  .book-card:hover .book-arrow { transform: translateX(4px); opacity: 1; }
+  .books-list { display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin: 0 auto; }
+  @media (max-width: 600px) {
+    .book-card { padding: 20px 18px; gap: 14px; }
+    .book-icon { flex: 0 0 44px; height: 44px; }
+    .book-icon svg { width: 20px; height: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="dust" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<svg class="rays" viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(400,0)">
+    <line x1="0" y1="0" x2="-400" y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="-260" y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="-130" y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0"    y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="130"  y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="260"  y2="380" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="0" y1="0" x2="400"  y2="380" stroke="#C9A84C" stroke-width="1"/>
+  </g>
+</svg>
+
+<main class="shell">
+  <header class="page-header">
+    <p class="page-eyebrow">Textes Sacrés</p>
+    <h1 class="page-title">Votre <span class="accent">Bibliothèque</span></h1>
+    <p class="page-sub">Quatre livres anciens, chacun ouvrant une porte. Appuyez sur celui de votre choix pour lire ses chapitres et accéder au PDF complet.</p>
+  </header>
+
+  <div class="star-divider"><span>★</span></div>
+
+  <section class="books-list">
+
+    <a class="book-card" href="../calling/index.html">
+      <span class="book-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </span>
+      <div class="book-body">
+        <h2 class="book-title">L'Appel de Mon Ange</h2>
+        <p class="book-desc">Un guide pour vous connecter à votre Ange Gardien — prières, réflexions et chemin de la reconnaissance.</p>
+      </div>
+      <span class="book-arrow">›</span>
+    </a>
+
+    <a class="book-card" href="../pdfs/The Song of the Divine.pdf" target="_blank" rel="noopener">
+      <span class="book-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </span>
+      <div class="book-body">
+        <h2 class="book-title">Le Chant du Divin</h2>
+        <p class="book-desc">La théologie et l'histoire du chant sacré — le langage que les anges partagent avec l'humanité.</p>
+      </div>
+      <span class="book-arrow">›</span>
+    </a>
+
+    <a class="book-card" href="../revelation/index.html">
+      <span class="book-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.9H20l-5 3.6 1.9 5.9L12 14.8 6.1 18.4 8 12.5 3 8.9h6.1z"/></svg>
+      </span>
+      <div class="book-body">
+        <h2 class="book-title">La Révélation de la Mer Morte</h2>
+        <p class="book-desc">Révélations du désert — amertume, silence, sel et la voix éternelle au cœur de la quiétude.</p>
+      </div>
+      <span class="book-arrow">›</span>
+    </a>
+
+    <a class="book-card" href="../ritual/index.html">
+      <span class="book-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+      <div class="book-body">
+        <h2 class="book-title">Rituel du Corps Divin</h2>
+        <p class="book-desc">Le corps comme temple sacré — des pratiques quotidiennes qui transforment la respiration, le mouvement et la présence.</p>
+      </div>
+      <span class="book-arrow">›</span>
+    </a>
+
+  </section>
+</main>
+
+<nav class="bottom-nav" aria-label="Navigation principale">
+  <div class="bottom-nav-inner">
+    <a class="nav-item" href="../index.html">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Accueil
+    </a>
+    <a class="nav-item active" href="index.html">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Bibliothèque
+    </a>
+    <a class="nav-item" href="../song/index.html">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      Chant
+    </a>
+    <a class="nav-item" href="../support/index.html">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      Support
+    </a>
+  </div>
+</nav>
+
+</body>
+</html>
