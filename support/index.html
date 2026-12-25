@@ -2,14 +2,21 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>Support & FAQ — L'Appel de Mon Ange</title>
 <meta property="og:title" content="Support & FAQ — L'Appel de Mon Ange">
 <meta property="og:description" content="Réponses aux questions les plus fréquentes sur votre coffret sacré.">
+<meta name="theme-color" content="#0B1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mon Ange">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -33,6 +40,7 @@
 
 <main class="shell">
   <header class="page-header">
+    <img class="brand-mark" src="../icon-192.png" alt="" width="76" height="76">
     <p class="page-eyebrow">Besoin d'Aide ?</p>
     <h1 class="page-title">Support & <span class="accent">FAQ</span></h1>
     <p class="page-sub">Réponses aux questions les plus fréquentes concernant votre coffret L'Appel de Mon Ange. Si votre question ne figure pas ici, descendez jusqu'en bas de la page pour nous contacter.</p>
@@ -237,94 +245,6 @@
   </section>
 
 </main>
-
-<style>
-  /* ============== CONTACT / REFUND FORM ============== */
-  .contact-section {
-    max-width: 640px; margin: 60px auto 40px;
-    background: linear-gradient(135deg, #0F0A04 0%, #15100A 100%);
-    border: 1px solid rgba(201,168,76,0.22);
-    border-radius: 8px;
-    padding: 36px 30px 32px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
-  }
-  .contact-section .star-divider { margin: 0 auto 28px; max-width: 360px; }
-  .contact-title {
-    font-family: 'Cinzel', serif; font-size: clamp(20px, 3vw, 26px);
-    font-weight: 700; color: var(--white);
-    text-align: center; letter-spacing: 1.5px; margin-bottom: 12px;
-  }
-  .contact-sub {
-    text-align: center; font-size: 15px; line-height: 1.65;
-    color: var(--muted); font-style: italic;
-    max-width: 460px; margin: 0 auto 32px;
-  }
-  .contact-form { display: flex; flex-direction: column; gap: 18px; }
-  .field-wrap { display: flex; flex-direction: column; gap: 8px; }
-  .field-label {
-    font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px;
-    text-transform: uppercase; color: var(--gold);
-  }
-  .field-input, .field-textarea {
-    background: rgba(8,5,3,0.7);
-    border: 1px solid rgba(201,168,76,0.25);
-    border-radius: 6px;
-    padding: 14px 16px;
-    color: var(--cream);
-    font-family: 'Lora', serif; font-size: 15px;
-    line-height: 1.55;
-    transition: border-color 0.2s, box-shadow 0.2s;
-    outline: none;
-  }
-  .field-input::placeholder, .field-textarea::placeholder {
-    color: rgba(142,124,102,0.65);
-    font-style: italic;
-  }
-  .field-input:focus, .field-textarea:focus {
-    border-color: var(--gold-light);
-    box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
-  }
-  .field-textarea { resize: vertical; min-height: 130px; font-family: 'Lora', serif; }
-
-  .contact-btn {
-    margin-top: 6px;
-    background: linear-gradient(135deg, #F8E5B0 0%, #C9A84C 100%);
-    color: #160E08; font-family: 'Cinzel', serif;
-    font-size: 14px; font-weight: 900; letter-spacing: 2px;
-    text-transform: uppercase;
-    padding: 16px 26px; border-radius: 40px;
-    border: 1px solid var(--gold-light);
-    box-shadow: 0 6px 24px rgba(201,168,76,0.35), inset 0 1px 0 rgba(255,255,255,0.35);
-    cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
-  }
-  .contact-btn:hover:not(:disabled) {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 32px rgba(201,168,76,0.5), inset 0 1px 0 rgba(255,255,255,0.45);
-  }
-  .contact-btn:disabled {
-    opacity: 0.4;
-    cursor: not-allowed;
-    box-shadow: none;
-    filter: grayscale(0.4);
-  }
-
-  .contact-success {
-    text-align: center;
-    margin-top: 14px;
-    font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 2px;
-    color: var(--gold-light); padding: 14px 18px;
-    background: rgba(201,168,76,0.08);
-    border: 1px solid rgba(201,168,76,0.32);
-    border-radius: 6px;
-  }
-
-  @media (max-width: 600px) {
-    .contact-section { padding: 28px 22px 26px; margin: 40px 16px 30px; }
-    .field-input, .field-textarea { padding: 12px 14px; font-size: 14px; }
-    .contact-btn { padding: 14px 22px; font-size: 13px; letter-spacing: 1.5px; }
-  }
-</style>
 
 <nav class="bottom-nav" aria-label="Navigation principale">
   <div class="bottom-nav-inner">

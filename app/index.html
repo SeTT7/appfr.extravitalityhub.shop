@@ -2,35 +2,20 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <title>Installer l'Application — L'Appel de Mon Ange</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mon Ange">
-<meta name="theme-color" content="#FBF7EE">
+<meta name="theme-color" content="#0B1220">
 <link rel="manifest" href="../manifest.json">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-  .install-wrap { max-width: 520px; margin: 60px auto 40px; text-align: center; padding: 36px 28px; }
-  .install-icon-wrap { width: 120px; height: 120px; margin: 0 auto 26px; border-radius: 50%; background: linear-gradient(135deg, rgba(248,229,176,0.18), rgba(201,168,76,0.04)); border: 1.5px solid rgba(248,229,176,0.4); box-shadow: 0 0 40px rgba(248,229,176,0.25); display: flex; align-items: center; justify-content: center; }
-  .install-icon-wrap img { width: 92px; height: 92px; border-radius: 50%; }
-  .install-title { font-family: 'Cinzel', serif; font-size: clamp(24px, 4vw, 32px); font-weight: 900; color: var(--white); margin-bottom: 10px; letter-spacing: 1px; }
-  .install-title .gold { color: var(--gold-light); }
-  .install-sub { font-size: 15px; color: var(--muted); font-style: italic; margin-bottom: 32px; line-height: 1.6; }
-  .install-action { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 18px 36px; background: linear-gradient(135deg, #D4A93D 0%, #8B6914 100%); color: #160E08; font-family: 'Cinzel', serif; font-size: 15px; font-weight: 900; letter-spacing: 2.5px; text-transform: uppercase; border-radius: 40px; border: 1px solid var(--gold-light); box-shadow: 0 8px 30px rgba(212,169,61,0.5), inset 0 1px 0 rgba(255,255,255,0.35); cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; min-width: 260px; }
-  .install-action:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(212,169,61,0.65); }
-  .install-action:disabled { opacity: 0.5; cursor: not-allowed; }
-  .install-action svg { width: 20px; height: 20px; }
-  .install-hint { margin-top: 26px; font-size: 13px; color: #B5A37F; line-height: 1.7; }
-  .install-hint strong { color: var(--gold-light); }
-  .install-success { color: #7BC97D; font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-top: 20px; display: none; }
-  .install-success.show { display: block; }
-</style>
 </head>
 <body>
 

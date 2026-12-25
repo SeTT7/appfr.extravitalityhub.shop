@@ -2,11 +2,11 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#FBF7EE">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B1220">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mon Ange">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -16,7 +16,7 @@
 <meta property="og:description" content="Un voyage spirituel à travers des textes sacrés, des chants grégoriens et des pratiques divines.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -40,6 +40,7 @@
 
 <main class="shell">
   <header class="page-header">
+    <img class="brand-mark" src="icon-192.png" alt="" width="76" height="76">
     <p class="page-eyebrow">L'Appel de</p>
     <h1 class="page-title">Mon Ange <span class="accent">Gardien</span></h1>
     <p class="page-sub">Un voyage spirituel à travers des textes sacrés, des chants grégoriens et des pratiques divines.</p>
@@ -106,45 +107,6 @@
   </section>
 
 </main>
-
-<style>
-  .briefing { max-width: 580px; margin: 0 auto 28px; text-align: center; font-family: 'Lora', Georgia, serif; font-size: clamp(15px, 2vw, 17px); line-height: 1.75; color: #D4C9B5; }
-  .briefing p { margin-bottom: 14px; }
-  .briefing p:last-child { margin-bottom: 0; }
-  .briefing strong { color: var(--gold-light); font-weight: 600; }
-  .briefing em { color: var(--gold); font-style: italic; }
-
-  .install-cta { max-width: 460px; margin: 0 auto 40px; text-align: center; padding: 22px 18px; background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(201,168,76,0.02)); border: 1px dashed rgba(201,168,76,0.35); border-radius: 10px; }
-  .install-cta .download-btn { margin-bottom: 10px; }
-  .install-cta-note { font-size: 12px; color: #8E7C66; font-style: italic; letter-spacing: 0.3px; }
-  body.is-pwa .install-cta { display: none; }
-
-  /* iOS install guide */
-  .ios-guide { text-align: left; animation: iosGuideIn 0.4s ease-out; }
-  @keyframes iosGuideIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
-  .ios-guide-title { font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); text-align: center; margin-bottom: 18px; text-shadow: 0 0 10px rgba(248,229,176,0.4); }
-  .ios-guide-steps { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-direction: column; gap: 14px; }
-  .ios-guide-steps li { display: flex; align-items: flex-start; gap: 12px; font-family: 'Lora', serif; font-size: 14px; line-height: 1.55; color: var(--cream); }
-  .ios-step-num { flex: 0 0 28px; height: 28px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-warm) 100%); color: #160E08; display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-weight: 900; font-size: 13px; box-shadow: 0 0 12px rgba(248,229,176,0.5); }
-  .ios-step-text strong { color: var(--gold-light); }
-  .ios-share-icon { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 5px; background: rgba(0,122,255,0.18); border: 1px solid rgba(0,122,255,0.6); color: #4DA3FF; vertical-align: middle; margin: 0 3px; }
-  .ios-guide-arrows { display: flex; justify-content: center; gap: 8px; margin: 4px 0 8px; font-size: 26px; color: var(--gold-light); text-shadow: 0 0 14px rgba(248,229,176,0.6); }
-  .ios-guide-arrows span { animation: bounceDown 1.4s ease-in-out infinite; }
-  .ios-guide-arrows span:nth-child(2) { animation-delay: 0.15s; }
-  .ios-guide-arrows span:nth-child(3) { animation-delay: 0.30s; }
-  @keyframes bounceDown { 0%, 100% { transform: translateY(0); opacity: 0.4; } 50% { transform: translateY(8px); opacity: 1; } }
-  .ios-guide-bottom-hint { text-align: center; font-family: 'Lora', serif; font-size: 12px; color: var(--gold); font-style: italic; letter-spacing: 0.5px; margin: 0; }
-  .ios-guide-bottom-hint svg { color: #4DA3FF; }
-
-  /* Hero cards */
-  .home-card-hero { padding: 28px 26px; align-items: center; }
-  .home-card-hero .home-card-icon { width: 54px; height: 54px; flex-basis: 54px; }
-  .home-card-hero .home-card-icon svg { width: 26px; height: 26px; }
-  .home-card-hero .home-card-title { font-size: 22px; margin-bottom: 4px; }
-  .home-card-hero .home-card-desc { font-size: 15px; }
-  .home-card-arrow { font-family: 'Cinzel', serif; font-size: 26px; color: var(--gold); opacity: 0.55; margin-left: auto; padding-left: 10px; transition: transform 0.2s, opacity 0.2s; }
-  .home-card-hero:hover .home-card-arrow { transform: translateX(4px); opacity: 1; }
-</style>
 
 <script>
   (function() {
